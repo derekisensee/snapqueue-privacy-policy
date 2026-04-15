@@ -14,5 +14,4 @@ Expected Pages URL:
 
 ## Before Publishing
 
-- Replace `derek@example.com` in `index.html` with your real privacy/support email.
 - Review the wording to make sure it matches the app’s real behavior and any third-party services you use.
